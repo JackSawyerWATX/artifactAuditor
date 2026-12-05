@@ -7,16 +7,22 @@ const collection = {
       name: "Earl Sinclair",
     },
     locations: [
-      {
-        gallery: "Hall A",
-        year:2020,
-      },
-      {
-        gallery: "Hall C",
-        year: 2024
-      }
+      { gallery: "Hall A", year: 2020 },
+      { gallery: "Hall C", year: 2024 },
     ],
-        tags: ["gold", "egypt"],
-        onDisplay: true
+    tags: ["gold", "egypt"],
+    onDisplay: true,
+  },
+  102: {
+    title: "Bronze Tablet",
+    category: "Inscription",
+    curator: {
+      id: 202,
+      name: "Robert Sinclair",
+    },
+    locations: [{ gallery: "Archive Wing", year: 2019 }],
+    tags: ["bronze", "writing"],
+    onDisplay: false,
   },
 };
+
