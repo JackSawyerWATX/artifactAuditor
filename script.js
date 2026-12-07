@@ -34,3 +34,11 @@ function getArtifactTitle(id) {
   return artifact ? artifact.title : "Artifact not found";
 }
 
+console.log(getArtifactTitle(102));
+
+function addTag(id, tag) {
+  const artifact = collection[id];
+  if (artifact && !artifact.tags.includes(tag)) {
+    artifact.tags.push(tag);
+  }
+}
