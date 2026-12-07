@@ -1,10 +1,10 @@
 const collection = {
   101: {
-    title: "Golden Mask",
+    title: "Ark of the Covanant",
     category: "Ceremonial",
     curator: {
       id: 201,
-      name: "Earl Sinclair",
+      name: "Henry Jones Jr.",
     },
     locations: [
       { gallery: "Hall A", year: 2020 },
@@ -26,3 +26,5 @@ const collection = {
   },
 };
 
+console.log(collection[101].title)
+console.log(collection[101].curator.name)
