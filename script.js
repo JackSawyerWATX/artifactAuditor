@@ -42,3 +42,7 @@ function addTag(id, tag) {
     artifact.tags.push(tag);
   }
 }
+
+addTag(101, "royal");
+console.log(collection[101].tags);
+
