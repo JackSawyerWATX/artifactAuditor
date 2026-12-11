@@ -83,5 +83,11 @@ function buildSummary(id) {
     return "Artifact not found";
   }
   const currentLocation = artifact.locations[artifact.locations.length - 1];
+  
+  return `${artifact.title}
+  Category: ${artifact.category}
+  Curator: ${artifact.curator.name}
+  Current Gallery: ${currentLocation.gallery}
+  On Display: ${artifact.onDisplay}`;
 }
 
