@@ -76,3 +76,12 @@ function updateCurator(id, name) {
 
 updateCurator(101, "Marcus Brody")
 console.log(collection[101].curator.name)
+
+function buildSummary(id) {
+  const artifact = collection[id];
+  if(!artifact) {
+    return "Artifact not found";
+  }
+  const currentLocation = artifact.locations[artifact.locations.length - 1];
+}
+
