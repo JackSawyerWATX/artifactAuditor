@@ -83,7 +83,7 @@ function buildSummary(id) {
     return "Artifact not found";
   }
   const currentLocation = artifact.locations[artifact.locations.length - 1];
-  
+
   return `${artifact.title}
   Category: ${artifact.category}
   Curator: ${artifact.curator.name}
@@ -91,3 +91,4 @@ function buildSummary(id) {
   On Display: ${artifact.onDisplay}`;
 }
 
+console.log(buildSummary(101))
