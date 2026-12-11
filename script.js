@@ -92,3 +92,4 @@ function buildSummary(id) {
 }
 
 console.log(buildSummary(101))
+
